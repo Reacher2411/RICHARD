@@ -1,12 +1,12 @@
 <div align="center">
 
-# Hola, soy Eduardo Rivas
+# Hola, soy [Ricardo Pérez]
 
-### Estudiante de Desarrollo de Software · El Salvador
+### Estudiante de Desarrollo de Software en el INSAMT  
 
-*construyendo mientras aprendo*
+*convirtiendo café en código funcional (la mayoría de las veces)*
 
-[![Node.js](https://img.shields.io/badge/NODE.JS-6DA25E?style=for-the-badge&logo=node.js&logoColor=white)](#) [![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](#) [![Astro](https://img.shields.io/badge/ASTRO-FF5D01?style=for-the-badge&logo=astro&logoColor=white)](#) [![El Salvador](https://img.shields.io/badge/EL%20SALVADOR-3B5998?style=for-the-badge&logo=google-maps&logoColor=white)](#) [![Linux](https://img.shields.io/badge/-0052CC?style=for-the-badge&logo=linux&logoColor=white)](#)
+[![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](#) [![TypeScript](https://img.shields.io/badge/TYPESCRIPT-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](#) [![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](#) [![Tailwind CSS](https://img.shields.io/badge/TAILWIND_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](#) [![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)](#)
 
 ---
 
@@ -14,9 +14,11 @@
 
 ## sobre mí
 
-Estudiante de desarrollo de software en INSAMT, El Salvador. No aprendo con tutoriales de "hola mundo" — despliego sitios con datos en producción y escribo scripts de automatización, que funcionen es otra cosa.
+Apasionado por la tecnología y creador de soluciones (y, seamos honestos, a veces de nuevos bugs). 
 
-* 💡 Creo que la mejor forma de aprender es tener algo que perder si lo haces mal.
-* 🐧 Fan de Linux, pero de los que todavía tienen amigos.
-* 👥 Actualmente coordinando un equipo de 5 para un proyecto open source que todavía no sé qué es, pero va a quedar bien.
-* 🤖 Super mega dev senior giga admin superior en preguntarle todo a la IA.
+
+
+* 🔍 Investigador de documentación oficial y foros de ayuda.
+* ⚡ Optimista por naturaleza: siempre creo que mi código va a compilar a la primera (casi nunca pasa).
+* 📦 Actualmente experimentando con bases de datos y subiendo proyectos reales que ya no me da vergüenza mostrar(en algunas oocasiones) .
+* ☕ Convencido de que un buen café y una playlist de música sin letra aumentan mi productividad en un 200%.
